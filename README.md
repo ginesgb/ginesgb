@@ -1,3 +1,6 @@
+![banner](./banner.jpg)
+
+
 # Hola, soy Ginés Granados 
 
 Trabajo en operaciones tecnológicas, construyendo y manteniendo sistemas
