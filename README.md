@@ -15,13 +15,6 @@ solos.
   para practicar con n8n.
 - Fuera del teclado: reparación de hardware móvil y microsoldadura.
 
-## Skills
-
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ginesgb&show_icons=true&theme=gruvbox)
-![Top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ginesgb&layout=compact&theme=gruvbox)
-
 ## Conectemos
 
 - Portfolio: [star-tech.es](https://star-tech.es)
